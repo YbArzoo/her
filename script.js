@@ -55,7 +55,7 @@ const message = [
   "It's your first birthday with me, and I want you to remember this...",
   "I want you to know how much I'm madly in love with you...",
   "I am just a crazy guy who is just in love with this amazing lady who is just amazing for me!",
-  "I hope you love the 22 letters I will give you after Mid-terms!",
+  "I hope you love the gifts and 22 things I will give you after Mid-terms!",
   "Happy Birthday, my Jaan Pakhi, my shonapakhi! I love you Shahnaz! 😚🥺💜"
 ];
 
@@ -95,3 +95,4 @@ function typeLetter() {
 
   type();
 }
+
